@@ -1,0 +1,602 @@
+[
+  {
+    "key": "atelier-noir",
+    "name": "Atelier Noir",
+    "description": "Contraste profundo, cabeçalho contínuo em azul-noite e corpo discreto.",
+    "recommended": "Institucional e pedidos",
+    "premium": true,
+    "collection": "atelier",
+    "settings": {
+      "name": "Atelier Noir",
+      "accent": "#285a84",
+      "background": "#e7edf4",
+      "surface": "#ffffff",
+      "text": "#253549",
+      "font": "Arial",
+      "width": 620,
+      "radius": 12
+    },
+    "blocks": [
+      {
+        "type": "logo",
+        "align": "left",
+        "bg": "#10253e",
+        "color": "#ffffff",
+        "size": 23,
+        "pad": 30,
+        "image_width": 150
+      },
+      {
+        "type": "heading",
+        "align": "left",
+        "bg": "#10253e",
+        "color": "#ffffff",
+        "size": 34,
+        "pad": 30,
+        "weight": "bold",
+        "text": "Uma atualização importante"
+      },
+      {
+        "type": "text",
+        "align": "left",
+        "bg": "#10253e",
+        "color": "#e1eaf3",
+        "size": 16,
+        "pad": 28,
+        "text": "Olá, {{customer_first_name}}! Confira sua atualização."
+      },
+      {
+        "type": "native",
+        "pad": 30,
+        "native_style": "ledger"
+      },
+      {
+        "type": "button",
+        "align": "left",
+        "bg": "#285a84",
+        "color": "#ffffff",
+        "button_radius": 7,
+        "pad": 26,
+        "text": "Consultar pedido",
+        "url": "{{order_url}}"
+      },
+      {
+        "type": "divider",
+        "pad": 3,
+        "color": "#dce6ef",
+        "content_width": 88
+      },
+      {
+        "type": "support",
+        "align": "left",
+        "size": 13,
+        "pad": 24,
+        "color": "#526477"
+      },
+      {
+        "type": "store_footer",
+        "bg": "#10253e",
+        "color": "#e1eaf3",
+        "align": "left",
+        "pad": 28,
+        "text": "Atendimento e informações da loja."
+      }
+    ]
+  },
+  {
+    "key": "maison-editorial",
+    "name": "Maison Editorial",
+    "description": "Fotografia editorial, tipografia serifada e filetes dourados em creme suave.",
+    "recommended": "Boas-vindas e relacionamento",
+    "premium": true,
+    "collection": "atelier",
+    "settings": {
+      "name": "Maison Editorial",
+      "accent": "#8b663f",
+      "background": "#ede8df",
+      "surface": "#fffdf8",
+      "text": "#3c3732",
+      "font": "Georgia",
+      "width": 580,
+      "radius": 3
+    },
+    "blocks": [
+      {
+        "type": "logo",
+        "align": "center",
+        "color": "#594432",
+        "size": 22,
+        "image_width": 138,
+        "pad": 28
+      },
+      {
+        "type": "image",
+        "image_asset": "maison-parcel.jpg",
+        "alt": "Embalagem ilustrativa em tecido e papel, sobre fundo claro",
+        "pad": 0,
+        "align": "center"
+      },
+      {
+        "type": "divider",
+        "color": "#b69a73",
+        "content_width": 30,
+        "pad": 5,
+        "align": "center"
+      },
+      {
+        "type": "heading",
+        "align": "center",
+        "color": "#3c3732",
+        "size": 34,
+        "pad": 24,
+        "weight": "normal",
+        "text": "Uma mensagem para você"
+      },
+      {
+        "type": "text",
+        "align": "center",
+        "color": "#62594f",
+        "size": 16,
+        "pad": 20,
+        "content_width": 88,
+        "text": "Olá, {{customer_first_name}}!"
+      },
+      {
+        "type": "space",
+        "height": 12
+      },
+      {
+        "type": "native",
+        "pad": 26,
+        "native_style": "minimal",
+        "content_width": 94
+      },
+      {
+        "type": "button",
+        "align": "center",
+        "bg": "#8b663f",
+        "color": "#ffffff",
+        "button_radius": 2,
+        "pad": 25,
+        "text": "Consultar pedido",
+        "url": "{{order_url}}"
+      },
+      {
+        "type": "divider",
+        "color": "#c8b79e",
+        "content_width": 80,
+        "align": "center",
+        "pad": 16
+      },
+      {
+        "type": "store_footer",
+        "bg": "#f1ebe0",
+        "color": "#5f5447",
+        "size": 12,
+        "pad": 22,
+        "align": "center",
+        "text": "Estamos à sua disposição."
+      },
+      {
+        "type": "social",
+        "bg": "#f1ebe0",
+        "color": "#5f5447",
+        "pad": 12,
+        "text": "Nossos canais"
+      }
+    ]
+  },
+  {
+    "key": "orbit-logistics",
+    "name": "Orbit Logistics",
+    "description": "Identidade verde-petróleo, etapas claras e cartão logístico com foco no serviço.",
+    "recommended": "Expedição e rastreamento",
+    "premium": true,
+    "collection": "atelier",
+    "settings": {
+      "name": "Orbit Logistics",
+      "accent": "#087b70",
+      "background": "#e5f2ef",
+      "surface": "#ffffff",
+      "text": "#203d3a",
+      "font": "Arial",
+      "width": 620,
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "type": "logo",
+        "align": "left",
+        "color": "#164942",
+        "size": 23,
+        "pad": 24,
+        "image_width": 132
+      },
+      {
+        "type": "heading",
+        "align": "left",
+        "bg": "#087b70",
+        "bg_mode": "gradient",
+        "bg_end": "#17524f",
+        "bg_angle": 122,
+        "color": "#ffffff",
+        "size": 31,
+        "pad": 27,
+        "weight": "bold",
+        "text": "Acompanhe seu pedido"
+      },
+      {
+        "type": "text",
+        "align": "left",
+        "bg": "#e9f6f2",
+        "color": "#2d514b",
+        "size": 15,
+        "pad": 23,
+        "text": "Olá, {{customer_first_name}}!"
+      },
+      {
+        "type": "timeline",
+        "bg": "#f0f8f6",
+        "color": "#214f48",
+        "pad": 22,
+        "active_step": 2
+      },
+      {
+        "type": "tracking",
+        "bg": "#e4f3ed",
+        "color": "#214f48",
+        "radius": 8,
+        "pad": 24,
+        "text": "Informações de entrega"
+      },
+      {
+        "type": "native",
+        "pad": 26,
+        "native_style": "card"
+      },
+      {
+        "type": "support",
+        "align": "left",
+        "color": "#446a62",
+        "pad": 20
+      },
+      {
+        "type": "store_footer",
+        "bg": "#164942",
+        "color": "#ffffff",
+        "align": "left",
+        "pad": 24,
+        "text": "Atendimento ao cliente."
+      }
+    ]
+  },
+  {
+    "key": "forma-receipt",
+    "name": "Forma Receipt",
+    "description": "Recibo minimalista inspirado em documentos financeiros, com totais em destaque.",
+    "recommended": "Pedidos e pagamentos",
+    "premium": true,
+    "collection": "atelier",
+    "settings": {
+      "name": "Forma Receipt",
+      "accent": "#243d65",
+      "background": "#e9eef5",
+      "surface": "#ffffff",
+      "text": "#24354d",
+      "font": "Arial",
+      "width": 560,
+      "radius": 8
+    },
+    "blocks": [
+      {
+        "type": "logo",
+        "align": "left",
+        "size": 21,
+        "pad": 25,
+        "image_width": 116,
+        "color": "#243d65"
+      },
+      {
+        "type": "divider",
+        "align": "center",
+        "color": "#243d65",
+        "content_width": 90,
+        "pad": 4
+      },
+      {
+        "type": "heading",
+        "align": "left",
+        "size": 28,
+        "pad": 22,
+        "weight": "bold",
+        "text": "Detalhes do pedido #{{order_number}}"
+      },
+      {
+        "type": "text",
+        "align": "left",
+        "size": 15,
+        "pad": 18,
+        "color": "#50627b",
+        "text": "Olá, {{customer_first_name}}!"
+      },
+      {
+        "type": "native",
+        "native_style": "receipt",
+        "bg": "#f5f7fa",
+        "border_width": 1,
+        "border_color": "#e2e8f0",
+        "radius": 5,
+        "pad": 25,
+        "content_width": 98
+      },
+      {
+        "type": "button",
+        "text": "Consultar pedido",
+        "url": "{{order_url}}",
+        "bg": "#243d65",
+        "weight": "bold",
+        "button_radius": 6,
+        "pad": 20
+      },
+      {
+        "type": "support",
+        "align": "left",
+        "color": "#586b82",
+        "size": 13,
+        "pad": 19
+      },
+      {
+        "type": "store_footer",
+        "bg": "#f0f3f8",
+        "color": "#52657e",
+        "align": "left",
+        "pad": 20,
+        "text": "Informações e atendimento."
+      }
+    ]
+  },
+  {
+    "key": "bloom-studio",
+    "name": "Bloom Studio",
+    "description": "Linguagem leve, contrastes suaves, título amplo e detalhes acolhedores.",
+    "recommended": "Conta, atendimento e pedidos",
+    "premium": true,
+    "collection": "atelier",
+    "settings": {
+      "name": "Bloom Studio",
+      "accent": "#a34d63",
+      "background": "#f9ebed",
+      "surface": "#fffdfd",
+      "text": "#42333a",
+      "font": "Trebuchet MS",
+      "width": 600,
+      "radius": 18
+    },
+    "blocks": [
+      {
+        "type": "logo",
+        "align": "center",
+        "color": "#783c4d",
+        "pad": 24,
+        "size": 24,
+        "image_width": 140
+      },
+      {
+        "type": "heading",
+        "align": "center",
+        "bg": "#f5dce3",
+        "color": "#71384a",
+        "size": 32,
+        "pad": 32,
+        "weight": "bold",
+        "text": "Uma mensagem para você"
+      },
+      {
+        "type": "text",
+        "align": "center",
+        "bg": "#faedf0",
+        "color": "#6d4350",
+        "size": 16,
+        "pad": 24,
+        "content_width": 90,
+        "text": "Olá, {{customer_first_name}}!"
+      },
+      {
+        "type": "space",
+        "height": 9
+      },
+      {
+        "type": "native",
+        "native_style": "minimal",
+        "pad": 25
+      },
+      {
+        "type": "button",
+        "bg": "#a34d63",
+        "text": "Consultar pedido",
+        "url": "{{order_url}}",
+        "button_radius": 20,
+        "pad": 20,
+        "align": "center"
+      },
+      {
+        "type": "support",
+        "bg": "#faedf0",
+        "color": "#6d4350",
+        "pad": 17,
+        "align": "center"
+      },
+      {
+        "type": "social",
+        "text": "Nossos canais",
+        "bg": "#fffdfd",
+        "pad": 15
+      },
+      {
+        "type": "store_footer",
+        "bg": "#f5dce3",
+        "color": "#71384a",
+        "align": "center",
+        "size": 12,
+        "pad": 21,
+        "text": "Conte sempre com nossa equipe."
+      }
+    ]
+  },
+  {
+    "key": "prism-commerce",
+    "name": "Prism Commerce",
+    "description": "Cabeçalho contemporâneo em gradiente, chamada central e resumo objetivo.",
+    "recommended": "Comunicação comercial e pedidos",
+    "premium": true,
+    "collection": "atelier",
+    "settings": {
+      "name": "Prism Commerce",
+      "accent": "#4b479e",
+      "background": "#ececf7",
+      "surface": "#ffffff",
+      "text": "#292b49",
+      "font": "Verdana",
+      "width": 620,
+      "radius": 14
+    },
+    "blocks": [
+      {
+        "type": "logo",
+        "align": "center",
+        "bg": "#36336f",
+        "color": "#ffffff",
+        "size": 20,
+        "pad": 24,
+        "image_width": 132
+      },
+      {
+        "type": "heading",
+        "align": "center",
+        "bg": "#36336f",
+        "bg_mode": "gradient",
+        "bg_end": "#5951a7",
+        "bg_angle": 140,
+        "color": "#ffffff",
+        "size": 30,
+        "pad": 28,
+        "weight": "bold",
+        "text": "Atualização do seu pedido"
+      },
+      {
+        "type": "text",
+        "align": "center",
+        "color": "#49466c",
+        "size": 15,
+        "pad": 23,
+        "content_width": 90,
+        "text": "Olá, {{customer_first_name}}!"
+      },
+      {
+        "type": "button",
+        "bg": "#4b479e",
+        "text": "Consultar pedido",
+        "url": "{{order_url}}",
+        "button_radius": 10,
+        "pad": 18
+      },
+      {
+        "type": "divider",
+        "align": "center",
+        "color": "#deddf4",
+        "content_width": 86,
+        "pad": 7
+      },
+      {
+        "type": "native",
+        "native_style": "card",
+        "pad": 26
+      },
+      {
+        "type": "support",
+        "bg": "#f2f0fb",
+        "color": "#4d4880",
+        "align": "center",
+        "pad": 18
+      },
+      {
+        "type": "store_footer",
+        "bg": "#36336f",
+        "color": "#ffffff",
+        "align": "center",
+        "pad": 23,
+        "text": "Equipe de atendimento."
+      }
+    ]
+  },
+  {
+    "key": "neutral-classic",
+    "name": "Neutral Classic",
+    "description": "Logotipo centralizado, títulos à esquerda em cinza e informações organizadas em painéis claros, sem linha do tempo.",
+    "recommended": "Pedidos, cancelamentos e comunicações institucionais",
+    "premium": true,
+    "collection": "atelier",
+    "settings": {
+      "name": "Neutral Classic",
+      "accent": "#626262",
+      "background": "#f4f4f4",
+      "surface": "#ffffff",
+      "text": "#454545",
+      "font": "Arial",
+      "width": 640,
+      "radius": 4
+    },
+    "blocks": [
+      {
+        "type": "logo",
+        "align": "center",
+        "bg": "#ffffff",
+        "color": "#555555",
+        "size": 20,
+        "pad": 24,
+        "image_width": 110
+      },
+      {
+        "type": "heading",
+        "align": "left",
+        "text": "Informações sobre seu pedido",
+        "color": "#646464",
+        "size": 27,
+        "weight": "bold",
+        "pad": 24
+      },
+      {
+        "type": "text",
+        "align": "left",
+        "text": "Olá, {{customer_first_name}}! Confira as informações abaixo.",
+        "color": "#575757",
+        "size": 15,
+        "pad": 24
+      },
+      {
+        "type": "native",
+        "native_style": "neutral",
+        "align": "left",
+        "pad": 24,
+        "color": "#454545",
+        "size": 14
+      },
+      {
+        "type": "divider",
+        "align": "center",
+        "color": "#dddddd",
+        "pad": 6,
+        "content_width": 92
+      },
+      {
+        "type": "footer",
+        "align": "left",
+        "text": "Atenciosamente,\nEquipe {{site_name}}",
+        "color": "#646464",
+        "size": 14,
+        "pad": 24,
+        "bg": "#ffffff"
+      }
+    ]
+  }
+]

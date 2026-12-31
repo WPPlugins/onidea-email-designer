@@ -1,0 +1,415 @@
+[
+  {
+    "key": "delivery-connect",
+    "name": "Delivery Connect",
+    "description": "Banner ilustrativo, etapas da entrega e rastreio em destaque.",
+    "premium": true,
+    "recommended": "Atualizações logísticas",
+    "settings": {
+      "name": "Delivery Connect",
+      "accent": "#167d82",
+      "background": "#e8f1f2",
+      "surface": "#ffffff",
+      "text": "#293d4d",
+      "width": 600,
+      "font": "Arial",
+      "radius": 12
+    },
+    "blocks": [
+      {
+        "type": "logo",
+        "image_width": 125,
+        "align": "left",
+        "pad": 20
+      },
+      {
+        "type": "image",
+        "image_asset": "delivery-banner.jpg",
+        "alt": "Ilustração de remessa e acompanhamento",
+        "pad": 0
+      },
+      {
+        "type": "heading",
+        "text": "Acompanhe seu pedido",
+        "align": "left",
+        "color": "#174c58",
+        "size": 27,
+        "pad": 24
+      },
+      {
+        "type": "timeline",
+        "text": "Jornada da entrega",
+        "active_step": 2,
+        "bg": "#f1f8f7",
+        "pad": 18
+      },
+      {
+        "type": "tracking",
+        "bg": "#e3f2f1",
+        "radius": 12,
+        "pad": 20
+      },
+      {
+        "type": "native"
+      },
+      {
+        "type": "store_footer",
+        "bg": "#174c58",
+        "color": "#ffffff",
+        "pad": 24
+      },
+      {
+        "type": "social",
+        "bg": "#f1f8f7",
+        "color": "#174c58"
+      }
+    ]
+  },
+  {
+    "key": "signature-letter",
+    "name": "Signature Letter",
+    "description": "Cabeçalho ilustrado em estilo editorial e mensagem de agradecimento.",
+    "premium": true,
+    "recommended": "Confirmações e boas-vindas",
+    "settings": {
+      "name": "Signature Letter",
+      "accent": "#58786d",
+      "background": "#ede9df",
+      "surface": "#fffdf8",
+      "text": "#293d4d",
+      "width": 600,
+      "font": "Georgia",
+      "radius": 10
+    },
+    "blocks": [
+      {
+        "type": "image",
+        "image_asset": "editorial-banner.jpg",
+        "alt": "Ilustração de cartão e envelope",
+        "pad": 0
+      },
+      {
+        "type": "logo",
+        "image_width": 115,
+        "color": "#425f56",
+        "pad": 18
+      },
+      {
+        "type": "divider",
+        "color": "#bca676",
+        "pad": 12,
+        "content_width": 36,
+        "align": "center"
+      },
+      {
+        "type": "heading",
+        "text": "Olá, {{customer_first_name}}!",
+        "font": "Georgia",
+        "size": 30,
+        "color": "#425f56",
+        "align": "center",
+        "pad": 16
+      },
+      {
+        "type": "text",
+        "text": "É uma satisfação ter você conosco. Confira as informações abaixo.",
+        "align": "center",
+        "pad": 16
+      },
+      {
+        "type": "native",
+        "pad": 24
+      },
+      {
+        "type": "button",
+        "text": "Visitar a loja",
+        "button_radius": 20,
+        "bg": "#58786d",
+        "size": 14
+      },
+      {
+        "type": "divider",
+        "color": "#ded6c4"
+      },
+      {
+        "type": "social",
+        "text": "Encontre-nos também",
+        "bg": "#f6f0e5"
+      },
+      {
+        "type": "store_footer",
+        "bg": "#f6f0e5",
+        "color": "#53695c"
+      }
+    ]
+  },
+  {
+    "key": "urban-receipt",
+    "name": "Urban Receipt",
+    "description": "Recibo moderno, sem banner, com hierarquia clara e bloco de pedido amplo.",
+    "premium": true,
+    "recommended": "Pedidos e pagamento",
+    "settings": {
+      "name": "Urban Receipt",
+      "accent": "#2d4d72",
+      "background": "#edf1f6",
+      "surface": "#ffffff",
+      "text": "#293d4d",
+      "width": 600,
+      "font": "Arial",
+      "radius": 8
+    },
+    "blocks": [
+      {
+        "type": "logo",
+        "align": "left",
+        "image_width": 145,
+        "pad": 16
+      },
+      {
+        "type": "heading",
+        "text": "Detalhes do pedido #{{order_number}}",
+        "align": "left",
+        "bg": "#233d5c",
+        "color": "#ffffff",
+        "size": 25,
+        "pad": 25
+      },
+      {
+        "type": "text",
+        "text": "{{customer_first_name}}, confira abaixo as informações do seu pedido.",
+        "pad": 20
+      },
+      {
+        "type": "native",
+        "pad": 22,
+        "bg": "#f3f6fa",
+        "radius": 8
+      },
+      {
+        "type": "button",
+        "text": "Acessar meu pedido",
+        "url": "{{order_url}}",
+        "align": "left",
+        "bg": "#2d4d72",
+        "button_radius": 7
+      },
+      {
+        "type": "divider",
+        "color": "#dce5ee"
+      },
+      {
+        "type": "store_footer",
+        "align": "left",
+        "bg": "#ffffff",
+        "color": "#4d667c"
+      }
+    ]
+  },
+  {
+    "key": "service-prime",
+    "name": "Service Prime",
+    "description": "Estilo de atendimento, sem imagem de topo, com faixas de cor e contatos.",
+    "premium": true,
+    "recommended": "Conta, avisos e atendimento",
+    "settings": {
+      "name": "Service Prime",
+      "accent": "#6956a0",
+      "background": "#f0edf6",
+      "surface": "#ffffff",
+      "text": "#293d4d",
+      "width": 600,
+      "font": "Arial",
+      "radius": 10
+    },
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "{{site_name}}",
+        "size": 23,
+        "color": "#ffffff",
+        "bg": "#4b3f79",
+        "align": "left",
+        "pad": 18
+      },
+      {
+        "type": "heading",
+        "text": "Estamos aqui para ajudar",
+        "color": "#4b3f79",
+        "size": 26,
+        "align": "left",
+        "pad": 22
+      },
+      {
+        "type": "text",
+        "text": "Olá, {{customer_first_name}}. Veja os detalhes desta comunicação.",
+        "pad": 18
+      },
+      {
+        "type": "native",
+        "pad": 22
+      },
+      {
+        "type": "support",
+        "text": "Se precisar, nossa equipe de atendimento está à disposição.",
+        "bg": "#f1edf9",
+        "color": "#4b3f79",
+        "radius": 10,
+        "pad": 22,
+        "align": "left"
+      },
+      {
+        "type": "social",
+        "text": "Nossos canais",
+        "color": "#4b3f79"
+      },
+      {
+        "type": "store_footer",
+        "bg": "#4b3f79",
+        "color": "#ffffff",
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "key": "track-compact",
+    "name": "Track Compact",
+    "description": "Acompanhamento compacto, com etapas numeradas e cartão de rastreio, sem banner.",
+    "premium": true,
+    "recommended": "Atualizações logísticas",
+    "settings": {
+      "name": "Track Compact",
+      "accent": "#bd692a",
+      "background": "#f5f1ec",
+      "surface": "#ffffff",
+      "text": "#293d4d",
+      "width": 600,
+      "font": "Arial",
+      "radius": 8
+    },
+    "blocks": [
+      {
+        "type": "logo",
+        "image_width": 110,
+        "align": "center",
+        "pad": 14
+      },
+      {
+        "type": "heading",
+        "text": "Sua entrega, passo a passo",
+        "color": "#ffffff",
+        "bg": "#96511f",
+        "size": 23,
+        "pad": 23
+      },
+      {
+        "type": "timeline",
+        "text": "Status ilustrativo da entrega",
+        "active_step": 3,
+        "bg": "#fff6eb",
+        "pad": 16
+      },
+      {
+        "type": "tracking",
+        "bg": "#fff8ef",
+        "border_width": 1,
+        "border_color": "#ead0b4",
+        "radius": 9,
+        "pad": 18
+      },
+      {
+        "type": "native",
+        "pad": 20
+      },
+      {
+        "type": "support",
+        "text": "Precisa de ajuda com a entrega?",
+        "align": "center",
+        "color": "#96511f",
+        "pad": 16
+      },
+      {
+        "type": "store_footer",
+        "bg": "#f5f1ec",
+        "color": "#625549"
+      }
+    ]
+  },
+  {
+    "key": "brand-minimal",
+    "name": "Brand Minimal",
+    "description": "Composição tipográfica clara, respiro e rodapé de marca sem banner.",
+    "premium": true,
+    "recommended": "Notificações gerais",
+    "settings": {
+      "name": "Brand Minimal",
+      "accent": "#2c5662",
+      "background": "#f1f4f5",
+      "surface": "#ffffff",
+      "text": "#293d4d",
+      "width": 600,
+      "font": "Arial",
+      "radius": 6
+    },
+    "blocks": [
+      {
+        "type": "logo",
+        "image_width": 120,
+        "align": "center",
+        "pad": 27
+      },
+      {
+        "type": "divider",
+        "color": "#5c8587",
+        "content_width": 22,
+        "align": "center",
+        "pad": 8
+      },
+      {
+        "type": "heading",
+        "text": "Uma mensagem para você",
+        "size": 28,
+        "color": "#294954",
+        "align": "left",
+        "pad": 24
+      },
+      {
+        "type": "text",
+        "text": "Olá, {{customer_first_name}}!",
+        "size": 17,
+        "pad": 14,
+        "align": "left"
+      },
+      {
+        "type": "native",
+        "pad": 24
+      },
+      {
+        "type": "space",
+        "height": 14
+      },
+      {
+        "type": "support",
+        "align": "left",
+        "text": "Obrigado por escolher a {{site_name}}.",
+        "pad": 20
+      },
+      {
+        "type": "divider",
+        "color": "#dce8e8"
+      },
+      {
+        "type": "store_footer",
+        "bg": "#edf4f4",
+        "align": "center",
+        "color": "#365c63"
+      },
+      {
+        "type": "social",
+        "text": "Conecte-se conosco",
+        "bg": "#edf4f4",
+        "color": "#365c63"
+      }
+    ]
+  }
+]

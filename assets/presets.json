@@ -1,0 +1,276 @@
+[
+  {
+    "key": "essential",
+    "name": "Essential",
+    "description": "Limpo, claro e versátil.",
+    "settings": {
+      "name": "Essential",
+      "accent": "#25475c",
+      "background": "#f0f3f6",
+      "surface": "#ffffff",
+      "font": "Arial",
+      "text": "#273649",
+      "width": 600
+    },
+    "blocks": [
+      {
+        "type": "logo"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "heading",
+        "text": "Olá, {{customer_first_name}}!",
+        "align": "left",
+        "size": 27,
+        "pad": 20
+      },
+      {
+        "type": "native"
+      },
+      {
+        "type": "support"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "key": "corporate",
+    "name": "Corporate",
+    "description": "Comunicação institucional.",
+    "settings": {
+      "name": "Corporate",
+      "accent": "#16465a",
+      "background": "#e8eef2",
+      "surface": "#ffffff",
+      "font": "Arial",
+      "text": "#273649",
+      "width": 600
+    },
+    "blocks": [
+      {
+        "type": "logo",
+        "align": "left"
+      },
+      {
+        "type": "heading",
+        "text": "Uma atualização importante",
+        "bg": "#16465a",
+        "color": "#ffffff",
+        "align": "left",
+        "size": 25,
+        "pad": 28
+      },
+      {
+        "type": "native"
+      },
+      {
+        "type": "button",
+        "text": "Acessar minha conta"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "key": "commerce",
+    "name": "Commerce",
+    "description": "Varejo, energia e praticidade.",
+    "settings": {
+      "name": "Commerce",
+      "accent": "#15803d",
+      "background": "#eff6f1",
+      "surface": "#ffffff",
+      "font": "Arial",
+      "text": "#273649",
+      "width": 600
+    },
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "{{site_name}}",
+        "bg": "#15803d",
+        "color": "#ffffff",
+        "size": 24,
+        "pad": 18
+      },
+      {
+        "type": "text",
+        "text": "Olá, {{customer_first_name}}! Confira as informações abaixo.",
+        "size": 16,
+        "pad": 24
+      },
+      {
+        "type": "native"
+      },
+      {
+        "type": "button",
+        "text": "Visitar a loja"
+      },
+      {
+        "type": "support",
+        "bg": "#e9f7ef",
+        "pad": 20
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "key": "elegance",
+    "name": "Elegance",
+    "description": "Sofisticação com tipografia clássica.",
+    "settings": {
+      "name": "Elegance",
+      "accent": "#75543e",
+      "background": "#f5f0e9",
+      "surface": "#fffdf9",
+      "font": "Georgia",
+      "text": "#273649",
+      "width": 600
+    },
+    "blocks": [
+      {
+        "type": "space",
+        "height": 12
+      },
+      {
+        "type": "logo",
+        "size": 26,
+        "color": "#75543e"
+      },
+      {
+        "type": "divider",
+        "color": "#d8cbb8"
+      },
+      {
+        "type": "heading",
+        "text": "Um momento especial",
+        "size": 29,
+        "color": "#75543e",
+        "pad": 28
+      },
+      {
+        "type": "native"
+      },
+      {
+        "type": "text",
+        "text": "É um prazer ter você conosco.",
+        "align": "center",
+        "color": "#75543e",
+        "pad": 24
+      },
+      {
+        "type": "footer",
+        "bg": "#f0e7da",
+        "color": "#75543e"
+      }
+    ]
+  },
+  {
+    "key": "editorial",
+    "name": "Editorial",
+    "description": "Livrarias, editoras e conteúdo.",
+    "settings": {
+      "name": "Editorial",
+      "accent": "#81374a",
+      "background": "#f5f2ef",
+      "surface": "#ffffff",
+      "font": "Georgia",
+      "text": "#273649",
+      "width": 600
+    },
+    "blocks": [
+      {
+        "type": "logo",
+        "align": "left",
+        "color": "#81374a"
+      },
+      {
+        "type": "divider",
+        "color": "#81374a"
+      },
+      {
+        "type": "heading",
+        "text": "Notícias da nossa loja",
+        "align": "left",
+        "size": 26,
+        "color": "#81374a"
+      },
+      {
+        "type": "text",
+        "text": "Olá, {{customer_first_name}}!",
+        "pad": 12
+      },
+      {
+        "type": "native"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "support",
+        "align": "left"
+      },
+      {
+        "type": "footer",
+        "bg": "#f6f1f2"
+      }
+    ]
+  },
+  {
+    "key": "business",
+    "name": "Business",
+    "description": "Objetivo e organizado, ideal para B2B.",
+    "settings": {
+      "name": "Business",
+      "accent": "#2c496b",
+      "background": "#edf1f5",
+      "surface": "#ffffff",
+      "font": "Verdana",
+      "text": "#273649",
+      "width": 600
+    },
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "{{site_name}}",
+        "align": "left",
+        "bg": "#2c496b",
+        "color": "#ffffff",
+        "size": 22,
+        "pad": 20
+      },
+      {
+        "type": "heading",
+        "text": "Comunicado de atendimento",
+        "align": "left",
+        "size": 21,
+        "pad": 20
+      },
+      {
+        "type": "native"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "support",
+        "align": "left",
+        "bg": "#eff3f7"
+      },
+      {
+        "type": "footer",
+        "align": "left"
+      }
+    ]
+  }
+]

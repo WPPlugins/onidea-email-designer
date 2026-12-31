@@ -1,0 +1,103 @@
+ONIDEA EMAIL DESIGNER — FREE
+Versão 1.1.3 | Guia de utilização
+
+Onidea Software Solutions
+Desenvolvido por Alan Valle
+https://www.onidea.com.br/
+contato@onidea.com.br
+
+Licença GPLv2 ou posterior. Consulte LICENSE.txt e CREDITS.txt.
+
+1. REQUISITOS
+- WordPress 6.2 ou posterior; WooCommerce 8.0 ou posterior; PHP 7.4 ou posterior.
+- Para publicar modelos de envio HTML, PHP DOM/libxml deve estar disponível.
+- Verifique os requisitos no menu Diagnóstico. Compatibilidade específica
+  com temas, extensões e clientes de e-mail deve ser validada na loja.
+
+2. PRIMEIROS PASSOS
+1. Instale e ative o WooCommerce e o Onidea Email Designer.
+2. Abra Email Designer no menu de administração.
+3. Em Temas e modelos, defina a marca, o logotipo, as cores e a tipografia.
+4. Selecione um e-mail no editor visual. Arraste e configure os componentes;
+   use as prévias desktop/mobile e salve o rascunho individual se necessário.
+5. Confira a prévia HTML, envie um teste para um endereço próprio e execute
+   o diagnóstico. Os testes usam dados de exemplo.
+
+3. PUBLICAÇÃO
+Até 13 notificações padrão do WooCommerce ficam disponíveis para publicação,
+quando registradas, habilitadas e em formato HTML:
+- Novo pedido (administrador).
+- Pedido cancelado e malsucedido (administrador e cliente).
+- Pedido aguardando, em processamento e concluído (cliente).
+- Pedido reembolsado (integral ou parcial), detalhes do pedido e nota.
+- Redefinição de senha e nova conta.
+Os valores de reembolso, instruções de pagamento e links de segurança
+permanecem no conteúdo nativo; o plugin não os gera nem registra.
+O botão Abrir editor é disponível para todas as notificações detectadas.
+
+Os demais tipos de notificação podem ser editados ou visualizados, mas
+continuam com o envio nativo. O envio personalizado exige formato HTML,
+notificação habilitada no WooCommerce, modelo publicado e integração ativa.
+
+- Salvar rascunho não modifica o modelo publicado.
+- Publicar individualmente ou em lote cria cópias dos modelos. No lote, são
+  usados o tema e os rascunhos previamente salvos; o botão Selecionar todas
+  marca apenas notificações HTML habilitadas. Publicações existentes ficam
+  desmarcadas ao abrir a janela, até serem escolhidas.
+- Publicar não envia e-mail. Se uma validação do lote falhar, a seleção não
+  é publicada.
+- Na aba Publicação, use Ativar integração após verificar os envios em
+  ambiente de testes. A integração está desativada em instalações novas.
+- Desativar integração restaura os envios nativos e preserva os modelos.
+  Retirar uma publicação remove apenas a cópia publicada.
+- Ao atualizar ou reinstalar, revise o estado da integração. Os modelos e
+  configurações são preservados; faça backup antes da atualização.
+
+4. CONTEÚDO E COMPATIBILIDADE
+- O WooCommerce continua controlando disparos, assunto, título, destinatário,
+  conteúdo dinâmico, rodapé e transporte de e-mail.
+- No editor, o bloco de conteúdo WooCommerce é obrigatório e único.
+- A opção Harmonizar com o tema ajusta as cores de títulos e tabelas nativas
+  reconhecidas em fundos claros e sólidos. Sem essa opção, as cores originais
+  são mantidas. Em caso de incompatibilidade, preserva-se o conteúdo original.
+- Variáveis e componentes ilustrativos de rastreio e etapas não fornecem
+  informações reais de transportadoras. São omitidos nos envios efetivos.
+- O status do pedido, por si só, não confirma pagamento ou entrega física.
+- Os assuntos/títulos reais e as traduções do conteúdo original seguem as
+  configurações do WooCommerce e de suas extensões.
+- A extensão não configura SMTP nem garante entrega na caixa de entrada.
+  Verifique SPF, DKIM, DMARC e a infraestrutura de e-mail da loja.
+
+5. DIAGNÓSTICO E PRIVACIDADE
+A Central de diagnóstico executa verificações locais de compatibilidade,
+motor HTML, segurança do modelo e integridade do pacote. As simulações não
+alteram pedidos, configurações ou publicações e não comprovam envio real.
+Valide as notificações em um ambiente de testes antes de ativar na loja.
+
+Identidade, rascunhos, perfis editoriais e modelos publicados são guardados
+no WordPress. Os resultados de layout por tipo de notificação e contagens
+agregadas de links protegidos permanecem por até sete dias. Não são
+armazenados IDs de pedidos, destinatários ou conteúdo dos e-mails nos
+diagnósticos. Um texto de privacidade sugerido está disponível no WordPress.
+Não há telemetria, chamadas de licenciamento ou ativação comercial.
+Imagens e URLs cadastradas pelo lojista podem ser acessadas pelos clientes
+de e-mail durante a exibição.
+
+Desativar ou excluir o plugin preserva as configurações e os modelos, para
+permitir atualização ou reinstalação sem perda inesperada.
+
+6. IDIOMA E SUPORTE
+As traduções usam os pacotes oficiais de idioma do WordPress. Parte dos
+textos editoriais e dos modelos permanece em português. Mensagens traduzidas
+dependem do pacote de idioma instalado. As traduções da loja e das extensões
+são independentes. Na atualização, as opções anteriores são copiadas sem
+sobrescrever as novas; mantenha um backup do banco de dados.
+
+Site e suporte: https://www.onidea.com.br/
+E-mail: contato@onidea.com.br
+
+CÓDIGO-FONTE
+Os arquivos assets/admin.js, assets/admin-notices.js e assets/admin.css
+são os fontes originais, editáveis e carregados diretamente pelo WordPress.
+Não há etapa de compilação/minificação nem dependência de build.
+Consulte a seção Source code and build instructions no readme.txt.

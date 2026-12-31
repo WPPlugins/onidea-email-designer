@@ -1,0 +1,17 @@
+ONIDEA EMAIL DESIGNER — CREDITS
+
+Developed by Alan Valle — Onidea Software Solutions
+https://www.onidea.com.br/
+
+The distributed PHP, JavaScript, CSS, JSON and bundled illustrative JPEG graphics
+are provided under GPL-2.0-or-later. See LICENSE.txt. The three original
+demonstration banners are included locally; the Maison image was generated as
+an original illustration using ImageGen. The design does not include external
+proprietary template source files or third-party font files. Dashicons, media
+tools and mail infrastructure are supplied by WordPress; order and email APIs
+are supplied by WooCommerce.
+
+Store owners supply their own logos, addresses, media and external links and are
+responsible for the rights to those assets. No attribution link is automatically
+inserted into customer email content. The plugin author credit appears in the
+administrative plugin interface. The institutional Onidea mark is provided by the project owner and is used only in administrative and distribution graphics. GPL licensing of the plugin code does not imply authorization to impersonate the Onidea brand. This edition does not use a commercial SDK.
